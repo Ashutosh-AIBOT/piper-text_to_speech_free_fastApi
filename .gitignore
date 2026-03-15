@@ -6,7 +6,6 @@ __pycache__/
 .Python
 env/
 venv/
-.env
 .venv
 pip-log.txt
 pip-delete-this-directory.txt
@@ -19,7 +18,6 @@ htmlcov/
 dmypy.json
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -39,8 +37,6 @@ test.wav
 Thumbs.db
 
 # Secrets
-.env
-.env.local
 .env.*.local
 *.pem
 *.key
@@ -56,3 +52,9 @@ models/
 tmp/
 temp/
 uploads/
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
+node_modules
